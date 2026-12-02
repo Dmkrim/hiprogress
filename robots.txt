@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dmkrim.github.io/hiprogress/sitemap.xml
+Sitemap: https://products.hiprogress.com/sitemap.xml
